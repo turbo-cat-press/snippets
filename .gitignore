@@ -1,0 +1,8 @@
+# turbo-cat-press/snippets
+*.swp
+.env.*.local
+tmp/
+.direnv/
+.idea/
+node_modules/
+dist/
